@@ -1,11 +1,14 @@
 {
   "name": "graviola-skills",
-  "owner": { "name": "Heuv Technologies" },
+  "owner": {
+    "name": "Heuv Technologies"
+  },
   "plugins": [
     {
       "name": "graviola",
       "description": "Find investors, test go-to-market hypotheses, and build hiring shortlists with Graviola.",
       "source": "./plugins/graviola"
     }
-  ]
+  ],
+  "description": "Graviola workflows for finding investors, validating new markets, and sourcing talent."
 }

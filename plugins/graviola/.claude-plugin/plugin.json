@@ -2,7 +2,11 @@
   "name": "graviola",
   "version": "1.0.0",
   "description": "Fundraising, go-to-market, and hiring workflows for the Graviola MCP server.",
-  "author": { "name": "Heuv Technologies" },
+  "author": {
+    "name": "Heuv Technologies"
+  },
   "homepage": "https://graviola.dev/",
-  "repository": "https://github.com/heuv-technologies/graviola-skills"
+  "repository": "https://github.com/heuv-technologies/graviola-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://data.graviola.dev/privacy"
 }
